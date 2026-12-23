@@ -1,3 +1,3 @@
 # Wizis lessons
 
-Video lessons shown on https://wizis.netlify.app/lessons.html
+Video lessons shown on https://wizispro.pages.dev/lessons.html
