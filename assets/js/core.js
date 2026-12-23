@@ -38,7 +38,7 @@
       if (params) for (const k in params) u.searchParams.set(k, params[k]);
       if (WZ.lang !== C.defaultLang) u.searchParams.set("lang", WZ.lang); else u.searchParams.delete("lang");
       const f = u.pathname.split("/").pop();
-      return (f === "lessons.html" ? "./" : "https://wizis.netlify.app/" + f) + u.search + u.hash;
+      return (f === "lessons.html" ? "./" : "https://wizispro.pages.dev/" + f) + u.search + u.hash;
     },
     onLangChange: null,
 
